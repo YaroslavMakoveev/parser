@@ -27,7 +27,6 @@ async function parsePage(url) {
   }
 }
 
-// 🧠 чистим имя файла
 function safeFileName(name) {
   return name
     .replace(/[\/\\?%*:|"<>]/g, "")
@@ -42,7 +41,6 @@ async function run(url) {
 
   const fileName = safeFileName(data.title) || "article";
 
-  // 🔥 уникальное имя файла (каждый запуск новый файл)
   const uniqueFileName = `${fileName}_${Date.now()}`;
 
   const output = {
